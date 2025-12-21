@@ -1,7 +1,7 @@
 use std::fs;
 
 pub fn main() {
-    let buff: String = fs::read_to_string("input/day1.txt").unwrap();
+    let buff: String = fs::read_to_string("./src/aoc2025/day1/test.txt").unwrap();
     let mut rotation: i32 = 50;
     let mut count: u32 = 0;
     for line in buff.trim().split("\n") {
@@ -27,7 +27,7 @@ pub fn main() {
             rotation += 100;
             count += 1;
         }
-        if rotation == 100 {
+        if (rotation == 100) {
             rotation = 0;
         }
         if rotation == 0 {
