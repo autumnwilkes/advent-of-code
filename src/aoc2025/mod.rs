@@ -46,11 +46,11 @@ macro_rules! both {
                 "input.txt"
             ))
             .unwrap();
-            $s::part1(b1.clone());
-            $s::part1(b2.clone());
-            $s::part2(b1.clone());
-            $s::part2(b2.clone());
+            $s::part1(b1.clone(), 10);
+            $s::part1(b2.clone(), 1000);
+            $s::part2(b1.clone(), 10);
+            $s::part2(b2.clone(), 1000);
         }
     };
 }
-both!(day7);
+both!(day8);
