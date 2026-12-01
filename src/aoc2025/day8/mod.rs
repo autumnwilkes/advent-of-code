@@ -21,7 +21,7 @@ pub fn part1(buff: String, pair: usize) {
     let mut network: HashMap<usize, &Vec<usize>> = HashMap::new();
     for i in 0..parsed.len() {
         let a = vec![i];
-        network.insert(i, &a);
+        // network.insert(i, &a);
     }
     let mut sorted = pairs.iter().sorted_by(|first, second| {
         //
@@ -30,7 +30,7 @@ pub fn part1(buff: String, pair: usize) {
     for _ in 0..pair {
         let (next, _) = sorted.next().unwrap();
         let mut new: Vec<usize> = network.get(&next.0).unwrap().to_vec();
-        new.append(&mut network.get(&next.1).unwrap().clone());
+        // new.append(&mut network.get(&next.1).unwrap().clone());
     }
 
     // for each pair, find the square of the distance between them, sort by this, then do calcs

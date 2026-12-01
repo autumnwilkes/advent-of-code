@@ -5,8 +5,10 @@ mod aoc2015;
 mod aoc2024;
 #[allow(unused)]
 mod aoc2025;
+#[allow(unused)]
+mod aoc2026;
 mod utils;
 fn main() {
     // aoc2015::main();
-    aoc2025::main();
+    aoc2026::main();
 }
