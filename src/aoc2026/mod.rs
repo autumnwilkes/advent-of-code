@@ -1,15 +1,3 @@
-/*mod day1;
-mod day2;
-mod day3;
-mod day4;
-mod day5;
-mod day6;
-mod day7;
-mod day8;
-pub fn main() {
-    day6::main();
-}*/
-
 macro_rules! general {
     ($s:ident, $x:expr) => {
         mod $s;
@@ -46,10 +34,8 @@ macro_rules! both {
                 "input.txt"
             ))
             .unwrap();
-            $s::part1(b1.clone());
-            $s::part1(b2.clone());
-            $s::part2(b1);
-            $s::part2(b2);
+            $s::day1(b1);
+            $s::day1(b2);
         }
     };
 }
